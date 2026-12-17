@@ -2,7 +2,7 @@
 
 An end-to-end machine learning system that detects fraudulent credit card transactions on a highly imbalanced dataset (0.17% fraud), compares four supervised and unsupervised algorithms, and explains every flagged transaction in real time using SHAP.
 
-**Live Demo:** _Coming soon_
+**Live Demo:** [Credit Card Fraud Detection App](https://maharajavishal2006-ui-credit-card-fraud-detection-app-tseu6i.streamlit.app)
 
 ---
 
@@ -48,4 +48,3 @@ An end-to-end machine learning system that detects fraudulent credit card transa
     python3 -m venv venv && source venv/bin/activate
     pip install -r requirements.txt
     streamlit run app.py
-    
